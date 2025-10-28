@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|c:\\users\\admin\\onedrive\\desktop\\carties\\src\\auctionservice\\data\\auctiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|solutionrelative:src\\auctionservice\\data\\auctiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|c:\\users\\admin\\onedrive\\desktop\\carties\\src\\auctionservice\\entities\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|solutionrelative:src\\auctionservice\\entities\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|c:\\users\\admin\\onedrive\\desktop\\carties\\src\\auctionservice\\entities\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|solutionrelative:src\\auctionservice\\entities\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|c:\\users\\admin\\onedrive\\desktop\\carties\\src\\auctionservice\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDB0B2F-92D7-44E6-8AE1-CB196DBC77E9}|src\\AuctionService\\AuctionService.csproj|solutionrelative:src\\auctionservice\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Status.cs",
+              "RelativeDocumentMoniker": "src\\AuctionService\\entities\\Status.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Status.cs",
+              "RelativeToolTip": "src\\AuctionService\\entities\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:41:52.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Auction.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Auction.cs",
+              "RelativeDocumentMoniker": "src\\AuctionService\\entities\\Auction.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Auction.cs",
+              "RelativeToolTip": "src\\AuctionService\\entities\\Auction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:41:50.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Item.cs",
+              "RelativeDocumentMoniker": "src\\AuctionService\\entities\\Item.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\entities\\Item.cs",
+              "RelativeToolTip": "src\\AuctionService\\entities\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:41:43.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuctionDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\data\\AuctionDbcontext.cs",
+              "RelativeDocumentMoniker": "src\\AuctionService\\data\\AuctionDbcontext.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\carties\\src\\AuctionService\\data\\AuctionDbcontext.cs",
+              "RelativeToolTip": "src\\AuctionService\\data\\AuctionDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:27:48.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
